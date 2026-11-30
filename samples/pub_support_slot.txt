@@ -1,0 +1,24 @@
+[Set]
+Name: Friday support slot - The Rusty Nail
+Venue: The Rusty Nail
+Date: 2026-12-04
+Slot: 45
+Sets: 1
+Talk: 15
+Encore: yes
+Style: soul / classic rock
+Band: The Nightjar Trio
+
+[Songs]
+Wild Horses | Rolling Stones | G | 138 | 3:22 | 5 | opener
+Sixteen Tons | Tennessee Ernie Ford | E | 126 | 2:38 | 4 | cover
+I Wanna Be Your Man | Rolling Stones | G | 112 | 1:52 | 3 | cover
+Proud Mary | CCR | D | 116 | 3:32 | 4 | cover, capo 2
+Brown Eyed Girl | Van Morrison | G | 103 | 3:28 | 4 | cover
+Dreams | Fleetwood Mac | F | 120 | 4:18 | 3 | cover, capo 3
+Route 66 | Bobby Fuller | E | 167 | 2:40 | 5 | cover
+Tush | ZZ Top | A | 125 | 3:30 | 4 | cover, capo 2
+Gimme Shelter | Rolling Stones | A | 128 | 5:52 | 5 | closer, needs practice
+Second Nature | Screamin' Jay Hawkins | E | 130 | 2:56 | 3 | cover, filler
+Bring It On Home | B.B. King | G | 116 | 2:14 | 3 | cover, filler
+Spirit in the Sky | Norman Greenbaum | A | 129 | 3:32 | 4 | encore

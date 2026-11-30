@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setlist Forge - setlist, running time and stage-run planner</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">SF</span>
+    <div class="brand-text">
+      <h1>Setlist Forge</h1>
+      <p class="tag">Paste a set brief. Get a setlist that fits the slot, a capo plan, the real running time and the list of things that will go wrong on the night.</p>
+    </div>
+  </div>
+  <span class="local">Local only &middot; no network calls</span>
+</header>
+
+<main class="layout">
+  <section class="panel input-panel">
+    <div class="panel-head">
+      <h2>The brief</h2>
+    </div>
+
+    <div id="samples" class="samples"></div>
+
+    <textarea id="brief" spellcheck="false" aria-label="Set brief"
+placeholder="[Set]
+Name: Friday at The Rusty Nail
+Venue: The Rusty Nail
+Date: 2026-12-04
+Slot: 45
+Sets: 1
+Talk: 15
+Encore: yes
+Band: The Nightjar Trio
+
+[Songs]
+Wild Horses | Rolling Stones | G | 138 | 3:22 | 5 | opener
+Proud Mary | CCR | D | 116 | 3:32 | 4 | cover, capo 2
+Route 66 | Bobby Fuller | E | 167 | 2:40 | 5 | cover
+Gimme Shelter | Rolling Stones | A | 128 | 5:52 | 5 | closer, needs practice
+Spirit in the Sky | Norman Greenbaum | A | 129 | 3:32 | 4 | encore"></textarea>
+
+    <div class="actions">
+      <button id="analyze" class="primary">Build the setlist</button>
+      <button id="clear" class="ghost">Clear</button>
+    </div>
+    <p class="hint">One song per line: Title | Artist | Key | BPM | Length | Energy | notes</p>
+
+    <div id="error" class="error hidden"></div>
+
+    <div class="saved">
+      <h3>Saved sets</h3>
+      <ul id="history" class="history"></ul>
+    </div>
+  </section>
+
+  <section class="panel result-panel">
+    <div id="results" class="results">
+      <div class="empty">
+        <h2>No setlist yet</h2>
+        <p>Load a sample or paste a brief, then press <strong>Build the setlist</strong>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

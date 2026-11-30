@@ -1,0 +1,10 @@
+[Set]
+Name: Thursday open mic
+Venue: The Old Library
+Style: folk / acoustic
+
+[Songs]
+The Water | Crowded House | G | 110 | 3:52 | 3 | acoustic
+Hallelujah | Leonard Cohen | C | 84 | 4:26 | 2
+Fast Car | Tracy Chapman | D | 102 | 4:50 | 3 | acoustic
+Vincent | Don McLean | G | 84 | 4:10 | 2 | acoustic

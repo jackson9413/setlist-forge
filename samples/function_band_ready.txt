@@ -1,0 +1,26 @@
+[Set]
+Name: Autumn Wedding - 6pm band
+Venue: The Old Rectory
+Date: 2026-12-20
+Slot: 60
+Sets: 2
+Talk: 20
+Encore: yes
+Style: jazz / soul
+Band: The Blue Room Trio
+
+[Songs]
+Fly Me to the Moon | Frank Sinatra | Am | 140 | 2:52 | 4 | cover
+Take the A Train | Duke Ellington | C | 160 | 3:02 | 5 | cover
+Autumn Leaves | Nina Simone | Gm | 96 | 3:14 | 3 | cover
+Feeling Good | Nina Simone | E | 96 | 3:22 | 4 | cover
+My Funny Valentine | Chet Baker | Cm | 68 | 3:48 | 2 | cover, acoustic
+Bye Bye Blackbird | Ella Fitzgerald | F | 200 | 3:06 | 5 | cover
+Cheek to Cheek | Ella Fitzgerald | G | 200 | 3:38 | 4 | cover
+The Very Thought of You | Chet Baker | F | 78 | 4:02 | 2 | cover, acoustic
+Satin Doll | Duke Ellington | Eb | 140 | 3:12 | 4 | cover
+Blue Bossa | Kenny Dorham | Cm | 140 | 4:44 | 3 | cover
+Mack the Knife | Bobby Darin | Fm | 132 | 3:44 | 4 | cover
+Mood Indigo | Duke Ellington | Bb | 96 | 3:34 | 3 | cover
+Summertime | Billie Holiday | Em | 84 | 3:44 | 2 | cover, acoustic
+A Night in Tunisia | Art Blakey | Bb | 180 | 5:32 | 5 | cover

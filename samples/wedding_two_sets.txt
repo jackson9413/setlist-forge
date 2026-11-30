@@ -1,0 +1,27 @@
+[Set]
+Name: Wedding - Hartley / Okonkwo
+Venue: Ashcombe Barn
+Date: 2026-12-12
+Slot: 55
+Sets: 2
+Talk: 20
+Encore: yes
+Style: modern soul / Motown
+Band: The Ashcombe Six
+
+[Songs]
+Lovely Day | Bill Withers | E | 100 | 3:48 | 4 | cover
+Valerie | Amy Winehouse | F | 105 | 3:26 | 5 | cover
+Signed Sealed Delivered | Stevie Wonder | F | 108 | 2:40 | 4 | cover
+Superstition | Stevie Wonder | Eb | 100 | 4:22 | 4 | cover, capo 3
+Dancing in the Moonlight | Toploader | F | 119 | 3:40 | 5 | cover
+Thinking Out Loud | Ed Sheeran | G | 80 | 4:56 | 2 | cover, acoustic
+Ain't No Mountain High Enough | Marvin Gaye | F | 108 | 2:58 | 4 | cover, filler
+Endless Love | Diana Ross | G | 74 | 4:08 | 2 | cover, acoustic
+You Are the Best Thing | Etta James | G | 96 | 3:16 | 4 | cover
+At Last | Etta James | F | 66 | 3:00 | 3 | cover
+I Can't Stop Loving You | Rufus | E | 96 | 3:24 | 4 | cover
+Let's Stay Together | Al Green | G | 116 | 3:52 | 5 | cover
+Uptown Funk | Bruno Mars | D | 115 | 4:30 | 5 | cover
+Just Dance | Lady Gaga | F | 119 | 3:52 | 5 | cover
+Marvin Gaye (Tribute) | Motown medley | D | 110 | 4:10 | 4 | medley, needs work
